@@ -42,4 +42,11 @@ module.exports = () => ({
       },
     ],
   ],
+
+  // ✅ Add this block
+  extra: {
+    eas: {
+      projectId: 'ed6a6e44-181a-4c27-a26c-99c51bd5045a',
+    },
+  },
 });
