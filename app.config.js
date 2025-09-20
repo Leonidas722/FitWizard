@@ -12,6 +12,8 @@ module.exports = () => ({
   orientation: 'portrait',
   platforms: ['ios', 'android', 'web'],
 
+  jsEngine: 'hermes', // ✅ ensure Hermes is always used (needed for MMKV)
+
   ios: {
     bundleIdentifier: 'com.leonidas999.fitwizard',
     supportsTablet: true,
@@ -36,17 +38,16 @@ module.exports = () => ({
     [
       'expo-notifications',
       {
-        icon: './assets/notification-icon.png', // add a small monochrome icon (96x96 recommended)
+        icon: './assets/notification-icon.png', // 96x96 monochrome recommended
         color: '#2563eb',
         mode: 'production',
       },
     ],
   ],
 
-  // ✅ Add this block
   extra: {
     eas: {
-      projectId: 'ed6a6e44-181a-4c27-a26c-99c51bd5045a',
+      projectId: 'ed6a6e44-181a-4c27-a26c-99c51bd5045a', // ✅ link to your EAS project
     },
   },
 });
